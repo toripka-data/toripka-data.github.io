@@ -1,22 +1,22 @@
 /*-- scss:defaults --*/
 // Lime Pace theme
-$forest:   #0C1F17;   // background
+$plum:   #800020;   // background
 $forest-2: #15301F;   // cards, code blocks
 $forest-3: #244A33;   // borders
 $lime:     #C6F432;   // main accent
 $ice:      #7CC6FE;   // second color
 $mist:     #E9F5EC;   // text
 
-$body-bg: $forest;
+$body-bg: $plum;
 $body-color: $mist;
 $primary: $lime;
 $secondary: $ice;
 $link-color: $lime;
 $link-hover-color: $ice;
-$navbar-bg: $forest;
+$navbar-bg: $plum;
 $navbar-fg: $mist;
 $navbar-hl: $lime;
-$footer-bg: $forest;
+$footer-bg: $plum;
 $footer-fg: rgba($mist, 0.75);
 $border-color: $forest-3;
 $code-block-bg: $forest-2;
