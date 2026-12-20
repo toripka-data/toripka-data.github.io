@@ -83,7 +83,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-a89007aa4bdfa88ee14c220d434c9ad0.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-1d9b7c72910c04f30db11e39eb3ab618.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-98cf8352d996951dd585527a532c8cbc.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -324,13 +324,13 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="what-actually-happened" class="level2">
 <h2 class="anchored" data-anchor-id="what-actually-happened">What actually happened</h2>
 <!-- Fill in: the real podium, and how the model's picks compared. -->
-<p>[ADD: actual Vegas podium and a one-line verdict on the model]</p>
+<p>Max Verstappen won the 2026 Las Vegas Grand Prix from pole, with Lando Norris in 2nd and Oscar Piastri in 3rd. My model, built on pre-qualifying data, predicted Kimi Antonelli, Verstappen and Charles Leclerc as the top three. It got two of those drivers right at the front of the field: Verstappen won, and Antonelli ran 2nd until a last-lap issue dropped him to 4th. Leclerc was the miss, finishing 10th, and the model didn’t see the McLaren double podium coming. Since the model ran before qualifying, it couldn’t account for Verstappen’s pole position, which matters a lot on a street circuit. Adding qualifying results is the next improvement I’d make.</p>
 </section>
 <section id="what-id-change" class="level2">
 <h2 class="anchored" data-anchor-id="what-id-change">What I’d change</h2>
 <ul>
 <li>Starting grid matters most, so re-running the model after qualifying is essential. Antonelli’s 5-place grid penalty changed the picture completely.</li>
-<li>[ADD: one more lesson]</li>
+<li>Adding in qualifying practice times to the data set to generate an even stronger model prediction, and reduce any misses in this current model with the drivers it initially predicted on the podium.</li>
 </ul>
 
 
@@ -921,12 +921,12 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <span id="cb2-55"><a href="#cb2-55" aria-hidden="true" tabindex="-1"></a><span class="fu">## What actually happened</span></span>
 <span id="cb2-56"><a href="#cb2-56" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-57"><a href="#cb2-57" aria-hidden="true" tabindex="-1"></a><span class="co">&lt;!-- Fill in: the real podium, and how the model's picks compared. --&gt;</span></span>
-<span id="cb2-58"><a href="#cb2-58" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">ADD: actual Vegas podium and a one-line verdict on the model</span><span class="co">]</span></span>
+<span id="cb2-58"><a href="#cb2-58" aria-hidden="true" tabindex="-1"></a>Max Verstappen won the 2026 Las Vegas Grand Prix from pole, with Lando Norris in 2nd and Oscar Piastri in 3rd. My model, built on pre-qualifying data, predicted Kimi Antonelli, Verstappen and Charles Leclerc as the top three. It got two of those drivers right at the front of the field: Verstappen won, and Antonelli ran 2nd until a last-lap issue dropped him to 4th. Leclerc was the miss, finishing 10th, and the model didn't see the McLaren double podium coming. Since the model ran before qualifying, it couldn't account for Verstappen's pole position, which matters a lot on a street circuit. Adding qualifying results is the next improvement I'd make.</span>
 <span id="cb2-59"><a href="#cb2-59" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-60"><a href="#cb2-60" aria-hidden="true" tabindex="-1"></a><span class="fu">## What I'd change</span></span>
 <span id="cb2-61"><a href="#cb2-61" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb2-62"><a href="#cb2-62" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Starting grid matters most, so re-running the model after qualifying is essential. Antonelli's 5-place grid penalty changed the picture completely.</span>
-<span id="cb2-63"><a href="#cb2-63" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">ADD: one more lesson</span><span class="co">]</span></span>
+<span id="cb2-63"><a href="#cb2-63" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>Adding in qualifying practice times to the data set to generate an even stronger model prediction, and reduce any misses in this current model with the drivers it initially predicted on the podium.</span>
 </code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
