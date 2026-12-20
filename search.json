@@ -56,6 +56,34 @@
     "text": "Next\nIn June 2027, one month before race day, I’ll retrain it with seven more months of runs and my brick workouts."
   },
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "",
+    "section": "",
+    "text": "Code"
+  },
+  {
+    "objectID": "index.html#featured-projects",
+    "href": "index.html#featured-projects",
+    "title": "",
+    "section": "Featured projects",
+    "text": "Featured projects\n\n\nVegas GP podium model\nLogistic regression in R on the 2026 F1 season to predict the Las Vegas Grand Prix podium.\n\n\nMy 70.3 run pace\nA regression model trained on 179 of my own runs, then tested on 12 runs it never saw.\n\n\nSee all projects →"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "Hi I’m Tori 👋🏼 I’m an endurance athlete with a background in kinesiology. I love digging into the numbers to see what they mean and using them to answer questions I’m curious about. I look at data from the sports I compete in and am passionate about, like running and triathlon, and from the ones I love to watch, like Formula 1. One question I’ve looked into is whether pole position really wins races in Formula 1.\nRight now I’m working on my M.S. in Data Analytics, with a focus on Sports Performance and Sport Business. This page is where I share my projects as I go, mostly in R and SQL.\nEducation\n\nM.S. Data Analytics, Sport Performance & Sport Business emphasis, University of Mississippi (in progress)\nB.S. Kinesiology, Oregon State University\n\nTools: R (tidyverse, ggplot2, machine learning), MySQL, Quarto\nExperience\n\nFacility Operations Team Member, Life Time\nFlexologist, StretchLab\nPT Aide & Office Assistant, Healing Motion Physical Therapy\n\nOff the clock: Marathons, Ultras, HYROX, and training for my first Ironman 70.3 (July 2027).\nDownload my resume (PDF)"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Every project starts with a question I actually wanted answered. Code for each one is on GitHub.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCan my own runs predict my 70.3 run pace?\n\n\n\nR\n\nmachine learning\n\nrunning\n\ntriathlon\n\n\n\nA regression model trained on 179 of my runs, tested on 12 it never saw.\n\n\n\nNov 23, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nPredicting the Las Vegas GP podium\n\n\n\nR\n\nmachine learning\n\nF1\n\n\n\nLogistic regression in R on the 2026 F1 season.\n\n\n\nNov 20, 2026\n\n\n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "projects/vegas-gp/index.html",
     "href": "projects/vegas-gp/index.html",
     "title": "Predicting the Las Vegas GP podium",
@@ -103,33 +131,5 @@
     "title": "Predicting the Las Vegas GP podium",
     "section": "What I’d change",
     "text": "What I’d change\n\nStarting grid matters most, so re-running the model after qualifying is essential. Antonelli’s 5-place grid penalty changed the picture completely.\nAdding in qualifying practice times to the data set to generate an even stronger model prediction, and reduce any misses in this current model with the drivers it initially predicted on the podium."
-  },
-  {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Every project starts with a question I actually wanted answered. Code for each one is on GitHub.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCan my own runs predict my 70.3 run pace?\n\n\n\nR\n\nmachine learning\n\nrunning\n\ntriathlon\n\n\n\nA regression model trained on 179 of my runs, tested on 12 it never saw.\n\n\n\nNov 23, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nPredicting the Las Vegas GP podium\n\n\n\nR\n\nmachine learning\n\nF1\n\n\n\nLogistic regression in R on the 2026 F1 season.\n\n\n\nNov 20, 2026\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "Hi I’m Tori 👋🏼 I’m an endurance athlete with a background in kinesiology. I love digging into the numbers to see what they mean and using them to answer questions I’m curious about. I look at data from the sports I compete in and am passionate about, like running and triathlon, and from the ones I love to watch, like Formula 1. One question I’ve looked into is whether pole position really wins races in Formula 1.\nRight now I’m working on my M.S. in Data Analytics, with a focus on Sports Performance and Sport Business. This page is where I share my projects as I go, mostly in R and SQL.\nEducation\n\nM.S. Data Analytics, Sport Performance & Sport Business emphasis, University of Mississippi (in progress)\nB.S. Kinesiology, Oregon State University\n\nTools: R (tidyverse, ggplot2, machine learning), MySQL, Quarto\nExperience\n\nFacility Operations Team Member, Life Time\nFlexologist, StretchLab\nPT Aide & Office Assistant, Healing Motion Physical Therapy\n\nOff the clock: Marathons, Ultras, HYROX, and training for my first Ironman 70.3 (July 2027).\nDownload my resume (PDF)"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "",
-    "section": "",
-    "text": "Code"
-  },
-  {
-    "objectID": "index.html#featured-projects",
-    "href": "index.html#featured-projects",
-    "title": "",
-    "section": "Featured projects",
-    "text": "Featured projects\n\n\nVegas GP podium model\nLogistic regression in R on the 2026 F1 season to predict the Las Vegas Grand Prix podium.\n\n\nMy 70.3 run pace\nA regression model trained on 179 of my own runs, then tested on 12 runs it never saw.\n\n\nDoes pole actually win?\nA MySQL database of 75 years of F1 results, queried to measure how starting position drives outcomes.\n\n\nSee all projects →"
   }
 ]
