@@ -8,24 +8,24 @@ $merlot:   #4B011D;   // code blocks, chart panels
 $garnet:   #5D0124;   // borders and dividers
 $crimson:  #70012B;   // buttons hover, highlights
 // Light accents (the palette is all darks, so text and links need these)
-$lime:     #C6F432;   // main accent
+$gold:     #E8C468;   // main accent
 $ice:      #7CC6FE;   // second color
 $mist:     #F7ECEF;   // text, warm off-white
 
 $body-bg: $maroon;
 $body-color: $mist;
-$primary: $lime;
+$primary: $gold;
 $secondary: $ice;
-$link-color: $lime;
+$link-color: $gold;
 $link-hover-color: $ice;
 $navbar-bg: $night;
 $navbar-fg: $mist;
-$navbar-hl: $lime;
+$navbar-hl: $gold;
 $footer-bg: $night;
 $footer-fg: rgba($mist, 0.75);
 $border-color: $garnet;
 $code-block-bg: $merlot;
-$code-color: $lime;
+$code-color: $gold;
 $table-color: $mist;
 $table-border-color: $garnet;
 $btn-font-weight: 700;
@@ -55,7 +55,7 @@ h3 { font-size: 1.1rem; }
   padding: 3rem 2.5rem;
   margin-bottom: 2.5rem;
   h1 { font-family: "Unbounded", sans-serif; text-transform: uppercase; font-size: 2.4rem; line-height: 1.15; margin: .6rem 0 1rem; color: $mist; }
-  .accent { color: $lime; }
+  .accent { color: $gold; }
   p { font-size: 1.15rem; max-width: 40rem; }
 }
 
@@ -64,7 +64,7 @@ h3 { font-size: 1.1rem; }
   font-size: .85rem;
   letter-spacing: .1em;
   text-transform: uppercase;
-  color: $lime;
+  color: $gold;
 }
 
 // Project cards on home and the listing page
@@ -74,21 +74,21 @@ h3 { font-size: 1.1rem; }
   border: 1px solid rgba($ice, 0.35);
   border-radius: 18px;
   padding: 1.25rem 1.4rem;
-  &:hover { border-color: $lime; background: mix($wine, $crimson, 70%); }
+  &:hover { border-color: $gold; background: mix($wine, $crimson, 70%); }
 }
 .quarto-grid-item .card-body, .quarto-grid-item .card-footer { background: transparent; }
 
 .btn-primary { color: $night !important; border-radius: 999px; padding: .7rem 1.4rem; }
 
 .callout-tip {
-  border-left-color: $lime !important;
-  .callout-header { background: rgba($lime, 0.12) !important; }
+  border-left-color: $gold !important;
+  .callout-header { background: rgba($gold, 0.12) !important; }
 }
 
 .stat {
   font-family: "Space Mono", monospace;
-  background: rgba($lime, 0.14);
-  color: $lime;
+  background: rgba($gold, 0.14);
+  color: $gold;
   border-radius: 8px;
   padding: .1rem .45rem;
   white-space: nowrap;

@@ -9,7 +9,7 @@
 
 ## 2. Make it yours (about 20 min)
 
-- `_quarto.yml`: replace `YOUR-GITHUB-USERNAME`, `YOUR-LINKEDIN` and `YOUR-INSTAGRAM`.
+- `_quarto.yml`: GitHub, LinkedIn and Instagram links are set in the navbar section.
 - `files/resume.pdf`: add your resume.
 - `projects/vegas-gp/thumbnail.png`: export a slide from your Vegas carousel.
 - Fill in every `[ADD: ...]` placeholder as each project finishes.
