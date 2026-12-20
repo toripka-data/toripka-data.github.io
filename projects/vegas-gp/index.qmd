@@ -53,9 +53,9 @@ The probabilities add up to more than 100% because three drivers make the podium
 ## What actually happened
 
 <!-- Fill in: the real podium, and how the model's picks compared. -->
-[ADD: actual Vegas podium and a one-line verdict on the model]
+Max Verstappen won the 2026 Las Vegas Grand Prix from pole, with Lando Norris in 2nd and Oscar Piastri in 3rd. My model, built on pre-qualifying data, predicted Kimi Antonelli, Verstappen and Charles Leclerc as the top three. It got two of those drivers right at the front of the field: Verstappen won, and Antonelli ran 2nd until a last-lap issue dropped him to 4th. Leclerc was the miss, finishing 10th, and the model didn't see the McLaren double podium coming. Since the model ran before qualifying, it couldn't account for Verstappen's pole position, which matters a lot on a street circuit. Adding qualifying results is the next improvement I'd make.
 
 ## What I'd change
 
 - Starting grid matters most, so re-running the model after qualifying is essential. Antonelli's 5-place grid penalty changed the picture completely.
-- [ADD: one more lesson]
+- Adding in qualifying practice times to the data set to generate an even stronger model prediction, and reduce any misses in this current model with the drivers it initially predicted on the podium.
