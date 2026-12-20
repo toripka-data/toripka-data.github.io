@@ -1,35 +1,34 @@
 /*-- scss:defaults --*/
-// Java & Cream theme
-$java:      #231815;   // page background
-$sceptre:   #5D0124;   // navbar, footer, code blocks
-$soil:      #4A2E27;   // cards and the intro box
-$cream:     #F5EFC6;   // text
-$masterkey: #DCCD8B;   // main accent: links, buttons, stats
-$cerulean:  #A5BCD6;   // second color: hover, chart
+// Cherry Corduroy theme
+$plum:    #40222E;   // Espresso plum: page background
+$cherry:  #8C2F4F;   // Cherry corduroy: navbar, footer, code blocks
+$card:    #55303F;   // a lighter step of espresso plum: cards and intro box
+$butter:  #FEFAE0;   // Warm butter: text
+$denim:   #C0D6ED;   // Baby blue denim: links, buttons, stats
 
-$body-bg: $java;
-$body-color: $cream;
-$primary: $masterkey;
-$secondary: $cerulean;
-$link-color: $masterkey;
-$link-hover-color: $cerulean;
-$navbar-bg: $sceptre;
-$navbar-fg: $cream;
-$navbar-hl: $masterkey;
-$footer-bg: $sceptre;
-$footer-fg: rgba($cream, 0.8);
-$border-color: rgba($cerulean, 0.3);
-$code-block-bg: $sceptre;
-$code-color: $masterkey;
-$table-color: $cream;
-$table-border-color: rgba($cerulean, 0.3);
+$body-bg: $plum;
+$body-color: $butter;
+$primary: $denim;
+$secondary: $cherry;
+$link-color: $denim;
+$link-hover-color: $butter;
+$navbar-bg: $cherry;
+$navbar-fg: $butter;
+$navbar-hl: $denim;
+$footer-bg: $cherry;
+$footer-fg: rgba($butter, 0.85);
+$border-color: rgba($denim, 0.3);
+$code-block-bg: $cherry;
+$code-color: $denim;
+$table-color: $butter;
+$table-border-color: rgba($denim, 0.3);
 $btn-font-weight: 700;
 
 $font-family-sans-serif: "Inter", "Helvetica Neue", Arial, sans-serif;
 $font-family-monospace: "Space Mono", Menlo, monospace;
 $headings-font-family: "Unbounded", "Inter", sans-serif;
 $headings-font-weight: 700;
-$headings-color: $cream;
+$headings-color: $butter;
 
 /*-- scss:rules --*/
 @import url("https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap");
@@ -39,18 +38,18 @@ h2 { text-transform: uppercase; font-size: 1.35rem; letter-spacing: 0.02em; marg
 h3 { font-size: 1.1rem; }
 
 .navbar {
-  border-bottom: 1px solid rgba($cerulean, 0.25);
+  border-bottom: 1px solid rgba($denim, 0.25);
   .navbar-title { font-family: "Unbounded", sans-serif; letter-spacing: 0.06em; text-transform: uppercase; font-size: 1rem; }
 }
 
 .hero {
-  background: $soil;
-  border: 1px solid rgba($cerulean, 0.3);
+  background: $card;
+  border: 1px solid rgba($denim, 0.3);
   border-radius: 24px;
   padding: 3rem 2.5rem;
   margin-bottom: 2.5rem;
-  h1 { font-family: "Unbounded", sans-serif; text-transform: uppercase; font-size: 2.4rem; line-height: 1.15; margin: .6rem 0 1rem; color: $cream; }
-  .accent { color: $masterkey; }
+  h1 { font-family: "Unbounded", sans-serif; text-transform: uppercase; font-size: 2.4rem; line-height: 1.15; margin: .6rem 0 1rem; color: $butter; }
+  .accent { color: $denim; }
   p { font-size: 1.15rem; max-width: 40rem; }
 }
 
@@ -59,31 +58,31 @@ h3 { font-size: 1.1rem; }
   font-size: .85rem;
   letter-spacing: .1em;
   text-transform: uppercase;
-  color: $masterkey;
+  color: $denim;
 }
 
 // Project cards on home and the listing page
 .grid > .g-col-12,
 .quarto-grid-item {
-  background: $soil;
-  border: 1px solid rgba($cerulean, 0.35);
+  background: $card;
+  border: 1px solid rgba($denim, 0.35);
   border-radius: 18px;
   padding: 1.25rem 1.4rem;
-  &:hover { border-color: $masterkey; background: mix($soil, $sceptre, 75%); }
+  &:hover { border-color: $denim; background: mix($card, $cherry, 75%); }
 }
 .quarto-grid-item .card-body, .quarto-grid-item .card-footer { background: transparent; }
 
-.btn-primary { color: $java !important; border-radius: 999px; padding: .7rem 1.4rem; }
+.btn-primary { color: $plum !important; border-radius: 999px; padding: .7rem 1.4rem; }
 
 .callout-tip {
-  border-left-color: $masterkey !important;
-  .callout-header { background: rgba($masterkey, 0.12) !important; }
+  border-left-color: $denim !important;
+  .callout-header { background: rgba($denim, 0.12) !important; }
 }
 
 .stat {
   font-family: "Space Mono", monospace;
-  background: rgba($masterkey, 0.14);
-  color: $masterkey;
+  background: rgba($denim, 0.14);
+  color: $denim;
   border-radius: 8px;
   padding: .1rem .45rem;
   white-space: nowrap;
