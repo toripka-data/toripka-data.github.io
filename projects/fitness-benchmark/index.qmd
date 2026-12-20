@@ -1,0 +1,62 @@
+---
+title: "Life Time vs Planet Fitness: same industry, opposite playbooks"
+description: "Benchmarking two public gym companies from their 10-K filings in Google Sheets."
+date: 2026-12-19
+categories: [Google Sheets, benchmarking, business analysis]
+---
+
+::: {.callout-tip}
+## Key finding
+Planet Fitness keeps [29.8%]{.stat} of each revenue dollar as operating income, nearly double Life Time's [16.1%]{.stat}. Life Time still earns more in total ($481M vs. $395M) because its revenue is more than twice as large.
+:::
+
+## The question
+
+I work in facility operations at Life Time, so I wanted to understand how a premium club compares with a low-cost, high-volume gym like Planet Fitness. How do two companies in the same industry make money so differently?
+
+## The data
+
+I pulled every figure from each company's fiscal 2025 10-K filing on SEC EDGAR, covering fiscal years 2024 and 2025 (both end December 31):
+
+- Revenue, operating income and net income from the income statements
+- Club counts, memberships and same-club sales growth from each company's management discussion (Item 7)
+
+Every number in the dataset lists the 10-K section it came from. [Download the data (CSV)](raw_data.csv)
+
+## The method
+
+I built the analysis in Google Sheets with three tabs:
+
+| Tab | What it does |
+| --- | --- |
+| Raw data | One row per company, year and metric, with units and source |
+| Calculations | Multi-condition `XLOOKUP` pulls each metric by ticker, year and metric name, then formulas calculate margins, growth and per-club figures |
+| Summary | A pivot table lays every metric side by side by company and year |
+
+Before building on the data, I checked it against the filings: revenue lines add up to each company's reported total, and club counts add up to total clubs. That check caught one typo in my own data entry.
+
+One judgment call mattered. Planet Fitness only books fees from its franchise clubs, not their full sales, so dividing its total revenue by all 2,896 clubs would understate it badly. For revenue per club, I compared company-owned clubs only.
+
+## Results
+
+| Fiscal 2025 | Life Time | Planet Fitness |
+| --- | --- | --- |
+| Total revenue | $3.0B | $1.3B |
+| Operating margin | 16.1% | 29.8% |
+| Revenue per club (company-owned) | $15.8M | $1.9M |
+| Members per club | 4,351 | 7,182 |
+| Revenue growth vs. 2024 | +14.3% | +12.1% |
+| Net new locations | +10 centers | +174 clubs |
+| Same-club sales growth | +11.1% | +6.7% |
+
+**Why the margins differ:** about 35% of Planet Fitness's revenue is franchise royalties and advertising fund fees from gyms that franchisees own and run, so that income comes in without the cost of operating the clubs. Life Time runs every center itself, and center operations plus rent take 64% of its revenue.
+
+**How each one grows:** Life Time grew revenue 14.3% while memberships grew only 1.3%, so the growth came from each member spending more. Planet Fitness grew mainly by adding clubs, most of them franchisee-owned.
+
+[ADD: link to the slide deck PDF]
+
+## What I'd change
+
+- A Life Time membership can cover a whole household, so members per club isn't a perfect one-to-one comparison with Planet Fitness members.
+- The two companies define same-club sales slightly differently, so that comparison is directional.
+- Adding a third public peer, such as Xponential Fitness, would show whether Planet Fitness's margins are typical for a franchise model.
