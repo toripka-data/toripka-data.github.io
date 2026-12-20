@@ -15,19 +15,14 @@ I'm finishing my M.S. in Data Analytics (Sport Performance & Sport Business) at 
 
 :::: {.grid}
 
-::: {.g-col-12 .g-col-md-4}
+::: {.g-col-12 .g-col-md-6}
 ### [Vegas GP podium model](projects/vegas-gp/index.qmd)
 Logistic regression in R on the 2026 F1 season to predict the Las Vegas Grand Prix podium.
 :::
 
-::: {.g-col-12 .g-col-md-4}
+::: {.g-col-12 .g-col-md-6}
 ### [My 70.3 run pace](projects/ironman-pace/index.qmd)
 A regression model trained on 179 of my own runs, then tested on 12 runs it never saw.
-:::
-
-::: {.g-col-12 .g-col-md-4}
-### [Does pole actually win?](projects/f1-sql/index.qmd)
-A MySQL database of 75 years of F1 results, queried to measure how starting position drives outcomes.
 :::
 
 ::::
