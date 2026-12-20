@@ -1,40 +1,35 @@
 /*-- scss:defaults --*/
-// Maroon theme, built from your Coolors palette (darkest to lightest)
-$ink:      #000000;   // deepest shadows
-$night:    #130007;   // navbar and footer
-$maroon:   #25000E;   // page background
-$wine:     #380116;   // cards, hero box
-$merlot:   #4B011D;   // code blocks, chart panels
-$garnet:   #5D0124;   // borders and dividers
-$crimson:  #70012B;   // buttons hover, highlights
-// Light accents (the palette is all darks, so text and links need these)
-$gold:     #E8C468;   // main accent
-$ice:      #7CC6FE;   // second color
-$mist:     #F7ECEF;   // text, warm off-white
+// Java & Cream theme
+$java:      #231815;   // page background
+$sceptre:   #4D0E12;   // navbar, footer, code blocks
+$soil:      #4A2E27;   // cards and the intro box
+$cream:     #F5EFC6;   // text
+$masterkey: #DCCD8B;   // main accent: links, buttons, stats
+$cerulean:  #A5BCD6;   // second color: hover, chart
 
-$body-bg: $maroon;
-$body-color: $mist;
-$primary: $gold;
-$secondary: $ice;
-$link-color: $gold;
-$link-hover-color: $ice;
-$navbar-bg: $night;
-$navbar-fg: $mist;
-$navbar-hl: $gold;
-$footer-bg: $night;
-$footer-fg: rgba($mist, 0.75);
-$border-color: $garnet;
-$code-block-bg: $merlot;
-$code-color: $gold;
-$table-color: $mist;
-$table-border-color: $garnet;
+$body-bg: $java;
+$body-color: $cream;
+$primary: $masterkey;
+$secondary: $cerulean;
+$link-color: $masterkey;
+$link-hover-color: $cerulean;
+$navbar-bg: $sceptre;
+$navbar-fg: $cream;
+$navbar-hl: $masterkey;
+$footer-bg: $sceptre;
+$footer-fg: rgba($cream, 0.8);
+$border-color: rgba($cerulean, 0.3);
+$code-block-bg: $sceptre;
+$code-color: $masterkey;
+$table-color: $cream;
+$table-border-color: rgba($cerulean, 0.3);
 $btn-font-weight: 700;
 
 $font-family-sans-serif: "Inter", "Helvetica Neue", Arial, sans-serif;
 $font-family-monospace: "Space Mono", Menlo, monospace;
 $headings-font-family: "Unbounded", "Inter", sans-serif;
 $headings-font-weight: 700;
-$headings-color: $mist;
+$headings-color: $cream;
 
 /*-- scss:rules --*/
 @import url("https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap");
@@ -44,18 +39,18 @@ h2 { text-transform: uppercase; font-size: 1.35rem; letter-spacing: 0.02em; marg
 h3 { font-size: 1.1rem; }
 
 .navbar {
-  border-bottom: 1px solid $garnet;
+  border-bottom: 1px solid rgba($cerulean, 0.25);
   .navbar-title { font-family: "Unbounded", sans-serif; letter-spacing: 0.06em; text-transform: uppercase; font-size: 1rem; }
 }
 
 .hero {
-  background: $wine;
-  border: 1px solid $garnet;
+  background: $soil;
+  border: 1px solid rgba($cerulean, 0.3);
   border-radius: 24px;
   padding: 3rem 2.5rem;
   margin-bottom: 2.5rem;
-  h1 { font-family: "Unbounded", sans-serif; text-transform: uppercase; font-size: 2.4rem; line-height: 1.15; margin: .6rem 0 1rem; color: $mist; }
-  .accent { color: $gold; }
+  h1 { font-family: "Unbounded", sans-serif; text-transform: uppercase; font-size: 2.4rem; line-height: 1.15; margin: .6rem 0 1rem; color: $cream; }
+  .accent { color: $masterkey; }
   p { font-size: 1.15rem; max-width: 40rem; }
 }
 
@@ -64,31 +59,31 @@ h3 { font-size: 1.1rem; }
   font-size: .85rem;
   letter-spacing: .1em;
   text-transform: uppercase;
-  color: $gold;
+  color: $masterkey;
 }
 
 // Project cards on home and the listing page
 .grid > .g-col-12,
 .quarto-grid-item {
-  background: $wine;
-  border: 1px solid rgba($ice, 0.35);
+  background: $soil;
+  border: 1px solid rgba($cerulean, 0.35);
   border-radius: 18px;
   padding: 1.25rem 1.4rem;
-  &:hover { border-color: $gold; background: mix($wine, $crimson, 70%); }
+  &:hover { border-color: $masterkey; background: mix($soil, $sceptre, 75%); }
 }
 .quarto-grid-item .card-body, .quarto-grid-item .card-footer { background: transparent; }
 
-.btn-primary { color: $night !important; border-radius: 999px; padding: .7rem 1.4rem; }
+.btn-primary { color: $java !important; border-radius: 999px; padding: .7rem 1.4rem; }
 
 .callout-tip {
-  border-left-color: $gold !important;
-  .callout-header { background: rgba($gold, 0.12) !important; }
+  border-left-color: $masterkey !important;
+  .callout-header { background: rgba($masterkey, 0.12) !important; }
 }
 
 .stat {
   font-family: "Space Mono", monospace;
-  background: rgba($gold, 0.14);
-  color: $gold;
+  background: rgba($masterkey, 0.14);
+  color: $masterkey;
   border-radius: 8px;
   padding: .1rem .45rem;
   white-space: nowrap;
