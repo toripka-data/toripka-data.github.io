@@ -1,28 +1,33 @@
 /*-- scss:defaults --*/
-// Lime Pace theme
-$plum:   #800020;   // background
-$forest-2: #15301F;   // cards, code blocks
-$forest-3: #244A33;   // borders
+// Maroon theme, built from your Coolors palette (darkest to lightest)
+$ink:      #000000;   // deepest shadows
+$night:    #130007;   // navbar and footer
+$maroon:   #25000E;   // page background
+$wine:     #380116;   // cards, hero box
+$merlot:   #4B011D;   // code blocks, chart panels
+$garnet:   #5D0124;   // borders and dividers
+$crimson:  #70012B;   // buttons hover, highlights
+// Light accents (the palette is all darks, so text and links need these)
 $lime:     #C6F432;   // main accent
 $ice:      #7CC6FE;   // second color
-$mist:     #E9F5EC;   // text
+$mist:     #F7ECEF;   // text, warm off-white
 
-$body-bg: $plum;
+$body-bg: $maroon;
 $body-color: $mist;
 $primary: $lime;
 $secondary: $ice;
 $link-color: $lime;
 $link-hover-color: $ice;
-$navbar-bg: $plum;
+$navbar-bg: $night;
 $navbar-fg: $mist;
 $navbar-hl: $lime;
-$footer-bg: $plum;
+$footer-bg: $night;
 $footer-fg: rgba($mist, 0.75);
-$border-color: $forest-3;
-$code-block-bg: $forest-2;
+$border-color: $garnet;
+$code-block-bg: $merlot;
 $code-color: $lime;
 $table-color: $mist;
-$table-border-color: $forest-3;
+$table-border-color: $garnet;
 $btn-font-weight: 700;
 
 $font-family-sans-serif: "Inter", "Helvetica Neue", Arial, sans-serif;
@@ -39,13 +44,13 @@ h2 { text-transform: uppercase; font-size: 1.35rem; letter-spacing: 0.02em; marg
 h3 { font-size: 1.1rem; }
 
 .navbar {
-  border-bottom: 1px solid $forest-3;
+  border-bottom: 1px solid $garnet;
   .navbar-title { font-family: "Unbounded", sans-serif; letter-spacing: 0.06em; text-transform: uppercase; font-size: 1rem; }
 }
 
 .hero {
-  background: $forest-2;
-  border: 1px solid $forest-3;
+  background: $wine;
+  border: 1px solid $garnet;
   border-radius: 24px;
   padding: 3rem 2.5rem;
   margin-bottom: 2.5rem;
@@ -65,15 +70,15 @@ h3 { font-size: 1.1rem; }
 // Project cards on home and the listing page
 .grid > .g-col-12,
 .quarto-grid-item {
-  background: $forest-2;
+  background: $wine;
   border: 1px solid rgba($ice, 0.35);
   border-radius: 18px;
   padding: 1.25rem 1.4rem;
-  &:hover { border-color: $lime; }
+  &:hover { border-color: $lime; background: mix($wine, $crimson, 70%); }
 }
 .quarto-grid-item .card-body, .quarto-grid-item .card-footer { background: transparent; }
 
-.btn-primary { color: $plum !important; border-radius: 999px; padding: .7rem 1.4rem; }
+.btn-primary { color: $night !important; border-radius: 999px; padding: .7rem 1.4rem; }
 
 .callout-tip {
   border-left-color: $lime !important;
@@ -89,5 +94,5 @@ h3 { font-size: 1.1rem; }
   white-space: nowrap;
 }
 
-// Charts saved with a forest background sit flush on the page
+// Charts are saved on the card color so they sit flush on the page
 img { border-radius: 14px; }
