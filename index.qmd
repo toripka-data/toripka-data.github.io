@@ -4,7 +4,7 @@ toc: false
 ---
 
 ::: {.hero}
-[ANALYZING SPORTS DATA · ENDURANCE ATHLETE]{.kicker}
+[DATA ANALYTICS · OPERATIONS · ENDURANCE ATHLETE]{.kicker}
 
 # Hi, I'm Tori. I turn [data]{.accent} into answers.
 
