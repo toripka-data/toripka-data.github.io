@@ -6,9 +6,9 @@ toc: false
 ::: {.hero}
 [DATA ANALYTICS · OPERATIONS · ENDURANCE ATHLETE]{.kicker}
 
-# Hi, I'm Tori. I turn [data]{.accent} into answers.
+# Hi, I'm Tori. I turn [sports and business data]{.accent} into answers that matter.
 
-I'm finishing my M.S. in Data Analytics (Sport Performance & Sport Business) at the University of Mississippi, with a B.S. in Kinesiology from Oregon State. I've created some projects in R and SQL around the sports I compete in and the ones I love to watch, like marathons, Ironman 70.3 and Formula 1, to answer the questions I'm curious about.
+I'm finishing my M.S. in Data Analytics (Sport Performance & Sport Business) at the University of Mississippi, with a B.S. in Kinesiology from Oregon State. I build projects in R and SQL that answer real questions, like predicting race results and my own Ironman 70.3 run pace. My operations work at Life Time keeps me focused on what's useful, not just what's interesting.
 :::
 
 ## Featured projects
